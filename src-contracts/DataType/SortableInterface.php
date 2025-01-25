@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Struct\Contracts;
+namespace Struct\Contracts\DataType;
 
 interface SortableInterface
 {
